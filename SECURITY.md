@@ -4,10 +4,7 @@
 
 Security updates are applied to the latest major release of `Uniform::HTMX::PSGI`.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 1.02    | :white_check_mark: |
-| < 1.02  | :x:                |
+Version 1.03
 
 ---
 

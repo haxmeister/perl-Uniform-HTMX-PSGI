@@ -6,7 +6,7 @@ use parent 'Uniform::HTMX';
 use Scalar::Util qw(blessed);
 use Carp qw(croak);
 
-our $VERSION = '1.02';
+our $VERSION = '1.03';
 
 sub new {
     my ($class, $env) = @_;
@@ -71,6 +71,7 @@ Uniform::HTMX::PSGI - Explicit framework-agnostic htmx adapter for the PSGI/Plac
         # Inject queued headers into the PSGI response
         return $htmx->apply($res);
     };
+
 =head1 DESCRIPTION
 
 C<Uniform::HTMX::PSGI> provides a seamless integration between the L<Uniform::HTMX> base class and

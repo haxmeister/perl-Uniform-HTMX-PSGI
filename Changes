@@ -1,4 +1,8 @@
 Revision history for Uniform::HTMX::PSGI
+
+1.01  2026-08-22
+        - Fixed documentation errors in POD and MD files.
+
 1.02  2026-08-23
         - Refactored to use direct object-oriented inheritance
           from the Uniform::HTMX base package.
