@@ -1,0 +1,8 @@
+Changes
+lib/Uniform/HTMX/PSGI.pm
+Makefile.PL
+MANIFEST
+MANIFEST.SKIP
+LICENSE
+t/00-load.t
+t/01-methods.t
