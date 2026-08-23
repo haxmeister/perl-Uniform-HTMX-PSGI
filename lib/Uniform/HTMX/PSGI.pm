@@ -5,7 +5,7 @@ use warnings;
 use Carp qw(croak);
 use parent 'Uniform::HTMX';
 
-our $VERSION = '1.00';
+our $VERSION = '1.01';
 
 # Constructor: Expects a standard PSGI %env Hash reference
 sub new {
@@ -123,6 +123,15 @@ it modifies its header stack directly. Otherwise, it stashes compiled headers in
 an isolated reference token located at C<$env-E<gt>{'htmx.outbound'}>.
 
 Returns C<$self> to support method chaining.
+
+=head1 SEE ALSO
+
+L<Uniform>
+
+L<Uniform::HTMX>
+
+L<Uniform::HTMX::Mojolicious>
+
 
 
 =head1 AUTHOR
