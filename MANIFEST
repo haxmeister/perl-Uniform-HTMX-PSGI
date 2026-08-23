@@ -4,5 +4,8 @@ Makefile.PL
 MANIFEST
 MANIFEST.SKIP
 LICENSE
-t/00-load.t
-t/01-methods.t
+CONTRIBUTING.md
+README.md
+SECURITY.md
+t/01-psgi.t
+
